@@ -1,0 +1,163 @@
+*{
+margin: 0;
+padding: 0;
+background-color: rgba(218, 187, 205, 0.551);
+
+font-family: sans-serif;
+}
+
+.nav{
+    height: 60px;
+    width: 100%;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    background-color: purple;
+    position: fixed;
+
+}
+
+.image{
+    width: 40px;
+    height: 40px;
+    background-color: blueviolet;
+    margin-right: 25px;
+    margin-left: 20px;
+    border-radius: 50%;
+    background-image: url("https://thumbs.dreamstime.com/b/chat-gpt-artificial-intelligence-bot-open-ai-robot-communication-education-speech-bubble-generative-copy-writing-student-271002940.jpg?w=992");
+    background-size: cover;
+}
+
+
+.name h5{
+    background-color: purple;
+    color: rgb(230, 238, 241);
+   padding-top: 8px;
+
+ 
+}
+
+
+.name   ul li{
+    font-size: 12px;
+    background-color: purple;
+color: rgb(7, 252, 7);
+font-weight: bold;
+}
+
+.footer{
+    display: flex;
+    align-items: center;
+    width: 100vw;
+    justify-content: space-around;
+    background-color: rgba(218, 187, 205, 0.551);
+}
+
+.footer button{
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+   
+ border : none;
+ background-color: rgba(218, 187, 205, 0.551);
+ cursor: pointer;
+}
+
+.footer input{
+    width: 80vw;
+    padding: 7px;
+    border-radius: 10px;
+    border: 3px solid rgb(195, 192, 192);
+    background-color: rgb(192, 131, 196);
+}
+.footer input::placeholder{
+color: rgb(48, 47, 47);
+   background-color: rgb(192, 131, 196);nt-weight: bold;
+font-weight: bold;
+}
+
+button img{
+    margin-right: 10px;
+  height: 30px;
+  width: 30px;
+  border-radius: 50%;
+}
+.chat{
+   
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    padding-top: 30px;
+    padding-left: 10px;
+  
+}
+
+.chat .p{
+
+    height:580px;
+    width: 95vw;
+    overflow-y: scroll; 
+    margin-bottom: 10px;
+    margin-right: 20px;
+}
+
+.botchat{
+display: flex;
+font-weight: 600;
+color: rgb(120, 113, 113);
+align-items: center;
+padding: 0px 10px;
+justify-content: left;
+margin-right: 200px;
+margin-bottom: 10px;
+border-radius: 10px;
+
+
+}
+.content{
+    display: flex;
+margin-top: 5px;
+ 
+}
+.p h5{
+    color: rgb(154, 5, 254);
+    margin-top: 7px;
+    margin-left: 5px;
+    margin-bottom: 5px;
+  
+}
+
+
+
+.image1{
+    width: 30px;
+    height: 30px;
+    background-color: blueviolet;
+    margin-right: 10px;
+    margin-left: 20px;
+    border-radius: 50%;
+    background-image: url("https://thumbs.dreamstime.com/b/chat-gpt-artificial-intelligence-bot-open-ai-robot-communication-education-speech-bubble-generative-copy-writing-student-271002940.jpg?w=992");
+    background-size: cover;
+}
+.ch{
+    display: flex;
+}
+.main{
+    margin-top: 50px;
+
+}
+.you{
+display: flex;
+float: inline-end;
+  text-align: right;
+  font-weight: bold;
+  color: rgb(247, 247, 249);
+  padding: 7px 15px;
+  border-radius: 10px;
+  background-color: purple;
+  display: inline;
+margin-right: 20px;
+margin-top: 20px;
+
+
+}
